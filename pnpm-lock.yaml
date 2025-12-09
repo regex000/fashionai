@@ -11,9 +11,6 @@ importers:
       '@ai-sdk/openai':
         specifier: latest
         version: 2.0.80(zod@3.25.76)
-      '@heyputer/puter.js':
-        specifier: ^2.1.10
-        version: 2.1.10
       '@hookform/resolvers':
         specifier: ^3.10.0
         version: 3.10.0(react-hook-form@7.68.0(react@19.2.0))
@@ -245,15 +242,6 @@ packages:
 
   '@floating-ui/utils@0.2.10':
     resolution: {integrity: sha512-aGTxbpbg8/b5JfU1HXSrbH3wXZuLPJcNEcZQFMxLs3oSzgtVu6nFPkbbGGUvBcUjKV2YyB9Wxxabo+HEH9tcRQ==}
-
-  '@heyputer/kv.js@0.2.1':
-    resolution: {integrity: sha512-YhVtzz7ZA/HmuaDvzZZhhUyQWBvp3/TXeY4jULssTdLJwT+tEM4BTYHXttORX+V5auvrYinjj8dNFQnby5T82w==}
-
-  '@heyputer/puter.js@2.1.10':
-    resolution: {integrity: sha512-ntbfnnw5Ze19N3eIh7RzfenmlAb6N/PGWhP/FHVG/AL/gevvi0yATbILHbtN4WCJ51QAJy5WdTJZBG+pRa6b1Q==}
-
-  '@heyputer/putility@1.1.1':
-    resolution: {integrity: sha512-auedlVnHli2o8VtyR3Uj8JjlyaC1OPWHtcTgYdsMF46i+/lHz2iXK47Pwq2J9fdgM6sJX9lGtDZL6T10xJRrOA==}
 
   '@hookform/resolvers@3.10.0':
     resolution: {integrity: sha512-79Dv+3mDF7i+2ajj7SkypSKHhl1cbln1OGavqrsF7p6mbUv11xpqpacPsGDCTRvCSjEEIez2ef1NveSVL3b0Ag==}
@@ -1855,15 +1843,6 @@ snapshots:
       react-dom: 19.2.0(react@19.2.0)
 
   '@floating-ui/utils@0.2.10': {}
-
-  '@heyputer/kv.js@0.2.1': {}
-
-  '@heyputer/puter.js@2.1.10':
-    dependencies:
-      '@heyputer/kv.js': 0.2.1
-      '@heyputer/putility': 1.1.1
-
-  '@heyputer/putility@1.1.1': {}
 
   '@hookform/resolvers@3.10.0(react-hook-form@7.68.0(react@19.2.0))':
     dependencies:
